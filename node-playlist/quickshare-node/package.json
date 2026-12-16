@@ -1,0 +1,24 @@
+{
+  "name": "quickshare",
+  "version": "1.0.0",
+  "description": "局域网文件共享服务器（Node / Express）",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "quickshare": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "multer": "^2.5.0"
+  },
+  "license": "MIT"
+}

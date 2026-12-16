@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= typeof title !== 'undefined' ? title : '局域网文件共享' %></title>
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="/static/css/bootstrap-icons.css" rel="stylesheet" />
+    <link href="/static/css/style.css" rel="stylesheet" />
+  </head>
+  <body data-port="<%= server_port %>">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="/">
+          <i class="bi bi-share"></i> QuickShare
+        </a>
+        <div class="d-flex align-items-center gap-2 ms-auto">
+          <span class="navbar-text share-url mb-0" id="shareUrl"></span>
+          <button
+            class="btn btn-outline-light btn-sm"
+            type="button"
+            data-action="copy-share-url"
+            aria-label="复制地址"
+          >
+            <i class="bi bi-clipboard"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container mt-2">
